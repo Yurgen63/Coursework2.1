@@ -4,21 +4,52 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5ff06c95-7c2f-4256-9dd4-aa16521afe92" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/skypro/examquestions/ExamquestionsApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/org/skypro/examquestions/ExamquestionsApplicationTests.java" afterDir="false" />
+    <list default="true" id="5ff06c95-7c2f-4256-9dd4-aa16521afe92" name="Changes" comment="Start">
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/skypro/examquestions/exam/controller/ExamController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/skypro/examquestions/exam/controller/ExamControllerAdvice.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/skypro/examquestions/exam/controller/JavaQuestionController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/skypro/examquestions/exam/model/Question.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/skypro/examquestions/exam/service/ExaminerService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/skypro/examquestions/exam/service/ExaminerServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/skypro/examquestions/exam/service/JavaQuestionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/skypro/examquestions/exam/service/QuestionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/skypro/service/ExaminerServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/skypro/service/JavaQuestionServiceTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/skypro/examquestions/ExamquestionsApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/ExamquestionsApplicationTests.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Yurgen63"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Yurgen63/Coursework2.1.git",
+    "accountId": "37ed4c83-3a09-4aed-b304-fcb9311797a9"
+  }
+}]]></component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -36,12 +67,45 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.ExamquestionsApplication.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "Cw",
     "kotlin-language-version-configured": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\user\Desktop\examquestions\src\test\java" />
+      <recent name="C:\Users\user\Desktop\examquestions\src\test\java\org\skypro" />
+      <recent name="C:\Users\user\Desktop\examquestions\src\test\examquestions" />
+      <recent name="C:\Users\user\Desktop\examquestions\src\test\examquestions\service" />
+      <recent name="C:\Users\user\Desktop\examquestions\src\test" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="org.skypro.examquestions" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="ExamquestionsApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.skypro.examquestions.ExamquestionsApplication" />
+      <module name="examquestions" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.skypro.examquestions.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ExamquestionsApplication" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="5ff06c95-7c2f-4256-9dd4-aa16521afe92" name="Changes" comment="" />
@@ -50,6 +114,19 @@
       <option name="presentableId" value="Default" />
       <updated>1788086870066</updated>
     </task>
+    <task id="LOCAL-00001" summary="Start">
+      <option name="closed" value="true" />
+      <created>1788087670105</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1788087670105</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Start" />
+    <option name="LAST_COMMIT_MESSAGE" value="Start" />
   </component>
 </project>
